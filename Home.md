@@ -1,7 +1,7 @@
 SMT-RAT is a C++ library consisting of a collection of
 SMT-compliant implementations of methods for solving quantifier-free (non)linear real and integer arithmetic (QF_LRA, QF_LIA, QF_NRA, QF_NIA) formulas, we refer to as modules. These modules can be 
 combined to (1) an SMT solver or (2) a theory solver in order to extend the supported logics of an
-existing SMT solver by supported logics of SMT-RAT. 
+existing SMT solver by the supported logics of SMT-RAT. 
 
 The latter is especially intended to be a testing environment for the development 
 of SMT compliant implementations of further methods tackling the supported logics.
