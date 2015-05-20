@@ -3,7 +3,7 @@ SMT compliant implementations of methods for solving quantifier-free (non)linear
 
 We want to encourage developer of SMT compliant implementations of further procedures in the supported or other logics to use SMT-RAT as an SMT solving environment. We tailored everything exactly towards this goal, for instance:
 
-* the creation, integration and usage of a new module is can be achieved automatically
+* the creation, integration and usage of a new module can be achieved automatically
 * the developer only fills the core methods of a module and can make use of, e.g., a rich set of methods on polynomials and formulas and other modules
 * we provide many useful features for the improvement of the implementated procedure (logging of assumptions of the satisfiability of occurring formulas to check them later with other SMT solver, quality-check of generated infeasible subsets, statistics collection, built-in delta debugging)
 
