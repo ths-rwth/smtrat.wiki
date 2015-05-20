@@ -7,15 +7,15 @@ satisfiability/unsatisfiability of occurring SMT formulas.
 
 If for instance the SMT solver based on the strategy of **RatOne** shall be used (we can also choose any self-composed strategy here), we can create it as follows:
 
-´´´
+```
  smtrat::RatOne yourSolver = smtrat::RatOne();
-´´´
+```
 
 We have seen, [how to construct an object representing an SMT formula](). Having this formula,
 we can add it to the formulas, whose conjunction the solver composed with SMT-RAT has to check later
 for satisfiability. Here we give an overview of all interfaces:
 
-* ´´´bool inform( const FormulaT& )´´´
+* ```bool inform( const FormulaT& )```
 		Informs the solver about a constraint, wrapped by the given formula. 
 		Optimally, the solver should be informed about all constraints,
         which it will receive eventually, before any of them is added as part of a formula with the 
