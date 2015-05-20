@@ -13,7 +13,7 @@ We want to encourage developer of SMT compliant implementations of further proce
 
 SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy specifying how to combine modules to a theory or SMT solver. The strategy specifies dynamically which modules have to solve a given formula, involving the formula's properties and the solving history.
 
-### Documentation
+## Documentation
 
 * You can either follow this wiki,
 
@@ -21,6 +21,6 @@ SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy
 
 * use the doxygen-generated [documentation](http://smtrat.github.io/).
 
-### Installation
+## Installation
 
 Look either into the [README](https://github.com/smtrat/smtrat/blob/master/README), the [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or [here](http://smtrat.github.io/getting_started.html).
