@@ -128,7 +128,8 @@ The third argument of this function is any string which helps to identify the as
 This method stores all collected assumptions to the file ```assumptions.smt2```, which can be checked later by any SMT solver which is capable to parse SMT-LIB files and solve the stored formula. As this method is static, we need to pass the module's manager (```*mpManager```). Note that this method will be automatically called when destructing the given manager. Invoking this method is only reasonable, if the solving aborts directly afterwards and, hence, omits the manager's destructor.
 
 ### Quality/Minimality check for infeasible subsets
-```void checkInfSubsetForMinimality
+```
+ void checkInfSubsetForMinimality
  (
      vector<FormulasT>::const_iterator,
      const string&,
@@ -140,7 +141,7 @@ This method checks the infeasible subset at the given position for minimality, t
 ### Collection of statistics
 Another important feature during the development of a new module is the collection of statistics. The script ```writeModule.py``` for the creation of a new module automatically adds a class to maintain statistics in the same folder in which the module itself is located. The members of this class store the statistics usually represented by primitive data types as integers and floats. They can be extended as one pleases and be manipulated by methods, which have also to be implemented in this class. SMT-RAT collects and prints these statistics automatically, if its command line interface is called with the option ```--statistics``` or ```-s```.
 
-### Solving settings
+### Module settings
 If the script ```writeModule.py``` for the creation of a new module is called with the option ```-s```, the module has also a template parameter being a settings object. The different settings objects are stored in the settings file again in the same folder as the module is located. Each of these setting objects assigns all settings, which are usually of type ```bool```, to values. The name of these objects must be of the form ```XYSettingsN```, if the module is called XYModule and with N being preferably a positive integer. Fulfilling these requirements, the settings to compile this module with, can be chosen, e.g., with ```ccmake```, by setting the compiler flag ```SMTRAT\_XY\_Settings``` to N. 
 
 Within the implementation of the module, its settings can then be accessed using its template parameter ```Settings```. If, for instance, we want to change the control flow of the implemented procedure in the new module depending on a setting ```mySetting``` being ```true```, we write the following:
