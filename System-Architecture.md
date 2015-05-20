@@ -37,7 +37,7 @@ The heart of an SMT solver usually forms a SAT solver. In SMT-RAT, the module SA
 
 ### Bibliography
 
-[[p1|internal-ref]][1] F. Corzilius and E. Ábrahám. Virtual substitution for SMT solving. In Proc. of FCT’11, volume 6914 of LNCS, pages 360–371. Springer, 2011.
+[1] F. Corzilius and E. Ábrahám. Virtual substitution for SMT solving. In Proc. of FCT’11, volume 6914 of LNCS, pages 360–371. Springer, 2011.
 
 [2] B. Dutertre and L. de Moura. A fast linear-arithmetic solver for DPLL(T). In Proc. of CAV’06, volume 4144 of LNCS, pages 81–94. Springer, 2006.
 
