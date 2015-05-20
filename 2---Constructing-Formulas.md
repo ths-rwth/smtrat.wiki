@@ -7,11 +7,11 @@ A formula being a leave wraps the corresponding objects representing a Boolean v
 We give a small example constructing the formula 
 ![](https://github.com/smtrat/smtrat/blob/master/manual/graphics/nra_formula.png)
 
-with the Boolean variable b and the real-valued variables x and y, for demonstration. Furthermore, we construct the QF_UF formula
+with the Boolean variable _b_ and the real-valued variables _x_ and _y_, for demonstration. Furthermore, we construct the QF_UF formula
 ![](https://github.com/smtrat/smtrat/blob/master/manual/graphics/uf_formula.png)
 
-with u, v and w being uninterpreted variables of not specified domains S and T, respectively,
-and f being a binary uninterpreted function with not specified domain SxS->T.
+with _u_, _v_ and w being uninterpreted variables of not specified domains _S_ and _T_, respectively,
+and _f_ being a binary uninterpreted function with not specified domain _SxS->T_.
 
 Firstly, we show how to create real and integer valued, Boolean and uninterpreted variables:
 
