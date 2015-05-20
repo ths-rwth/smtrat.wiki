@@ -6,9 +6,10 @@ We want to encourage developer of SMT compliant implementations of further proce
 * the creation, integration and usage of a new module can be achieved automatically
 * the developer only fills the core methods of a module and can make use of, e.g., the existing modules and a rich set of methods on polynomials and formulas 
 * we provide many useful features for the improvement of the implemented procedure:
- * logging of assumptions of the satisfiability of occurring formulas to check them later with other SMT solver
- * quality-check of generated infeasible subsets
- * statistics collection, built-in delta debugging
+ * logging of assumptions of the satisfiability of occurring formulas to check their correctness later with other SMT solvers
+ * quality-check of generated infeasible subsets (how small is it?)
+ * statistics collection
+ * built-in delta debugging
 
 SMT-RAT provides a graphical user interface for the creation of a strategy of such
 module combinations. It specifies dynamically which modules have to solve a 
