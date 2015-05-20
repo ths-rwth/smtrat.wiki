@@ -61,7 +61,7 @@ There are three options how this module can answer: it either determines that th
 ```
 If this method is called, the last result of a satisfiability check was ```True``` and no further formulas have been added to the received formula, this module needs to fill its member ```mModel``` with a model. This model must be complete, that is all variables and uninterpreted functions occurring in the received formula must be assigned to a value of their corresponding domain. It might be necessary to involve the backends using the method ```getBackendsModel()``` (if they have been asked for the satisfiability of a sub-problem). It stores the model of one backend into the model of this module.
 
-### Running backend modules
+## Running backend modules
 Modules can always call a backend in order to check the satisfiability of any conjunction of formulas. Fortunately, there is no need to manage the assertion of formulas to or removing of formulas from the backend. This would be even more involved as we do allow changing the backend if it is appropriate (more details to this are explained in [here](https://github.com/smtrat/smtrat/wiki/5---Composing-A-Solver)).
 
 Running the backend is done in two steps:
@@ -109,4 +109,47 @@ If, by reason of a later removing of received formulas, there is no conjunction 
 The second step is really just calling ```runBackends``` and processing its return value, which can be
 ```True```, ```False```, or ```Unknown```.
 
-### Auxilliary functions
+## Auxilliary functions
+The ```module``` class provides a rich set of methods for the analysis of the implemented procedures in a module and debugging purposes. Besides all the printing methods, which print the contents of a member of this module to the given output stream, SMT-RAT helps to maintain the correctness of new modules during their development. It therefore provides methods to store formulas with their assumed satisfiability status in order to check them belatedly by any SMT solver which is capable to parse SMT-LIB files and solve the stored formula. To be able to use the following methods, the compiler flag ```SMTRAT_DEVOPTION_Validation``` must be activated, which can be easily achieved when using, e.g., ```ccmake```.
+
+### Logging and validating assumptions 
+```static void addAssumptionToCheck( const X&, bool, const string& )```
+
+Adds the given formulas to those, which are going to be stored as an SMT-LIB file, with the assumption that they are satisfiable, if the given Boolean argument is ```true```, or unsatisfiable, if the given Boolean argument is ```false```. The formulas can be passed as one of the following types (```X``` can be one of the following data structures)
+* ```Formula``` (a single formula of any type)
+* ```ModuleInput``` (the entire received or passed formula of a module)
+* ```FormulasT``` (a set of formulas, which is considered to be a conjunction)
+* ```ConstraintsT``` (a set of constraints, which is considered to be a conjunction)
+
+The third argument of this function is any string which helps to identify the assumption, e.g., involving the name of the module and for which purpose this assumption has been made.
+
+```static void storeAssumptionsToCheck( const Manager& )```
+	
+This method stores all collected assumptions to the file ```assumptions.smt2```, which can be checked later by any SMT solver which is capable to parse SMT-LIB files and solve the stored formula. As this method is static, we need to pass the module's manager (```*mpManager```). Note that this method will be automatically called when destructing the given manager. Invoking this method is only reasonable, if the solving aborts directly afterwards and, hence, omits the manager's destructor.
+
+### Quality/Minimality check for infeasible subsets
+```void checkInfSubsetForMinimality
+(
+    vector<FormulasT>::const_iterator,
+    const string&,
+    unsigned
+) const
+```
+This method checks the infeasible subset at the given position for minimality, that is it checks whether there is a subset of it having maximally $n$ elements less while still being infeasible. As for some approaches it is computationally to hard to provide always a minimal infeasible subset, they rather provide infeasible subsets not necessarily being minimal. This method helps to analyze how close the size of the encountered infeasible subsets is to a minimal one.
+
+### Collection of statistics
+Another important feature during the development of a new module is the collection of statistics. The script ```writeModule.py``` for the creation of a new module automatically adds a class to maintain statistics in the same folder in which the module itself is located. The members of this class store the statistics usually represented by primitive data types as integers and floats. They can be extended as one pleases and be manipulated by methods, which have also to be implemented in this class. SMT-RAT collects and prints these statistics automatically, if its command line interface is called with the option ```--statistics``` or ```-s```.
+
+### Solving settings
+If the script ```writeModule.py``` for the creation of a new module is called with the option ```-s```, the module has also a template parameter being a settings object. The different settings objects are stored in the settings file again in the same folder as the module is located. Each of these setting objects assigns all settings, which are usually of type ```bool```, to values. The name of these objects must be of the form ```XYSettingsN```, if the module is called XYModule and with N being preferably a positive integer. Fulfilling these requirements, the settings to compile this module with, can be chosen, e.g., with ```ccmake```, by setting the compiler flag ```SMTRAT\_XY\_Settings``` to N. 
+
+Within the implementation of the module, its settings can then be accessed using its template parameter ```Settings```. If, for instance, we want to change the control flow of the implemented procedure in the new module depending on a setting ```mySetting``` being ```true```, we write the following:
+```
+..
+if(Settings::mySettings)
+{
+    ..
+}
+..
+```
+This methodology assures that the right control flow is chosen during compilation and, hence, before runtime. 
