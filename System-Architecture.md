@@ -45,7 +45,7 @@ The heart of an SMT solver usually forms a SAT solver. In SMT-RAT, the module SA
 
 [4] S. Gao, M. K. Ganai, F. Ivancic, A. Gupta, S. Sankaranarayanan, and E. M. Clarke. Integrating ICP and LRA solvers for deciding nonlinear real arithmetic problems. In Proc. of FMCAD’10, pages 81–89. IEEE, 2010.
 
-[5] S. Junges, U. Loup, F. Corzilius, and E. A ́brah ́am. On Gr ̈obner bases in the context of satisfiability-modulo-theories solving over the real numbers. Technical Report AIB-2013-08, RWTH Aachen University, 2013.
+[5] S. Junges, U. Loup, F. Corzilius, and E. Ábrahám. On Gröbner bases in the context of satisfiability-modulo-theories solving over the real numbers. Technical Report AIB-2013-08, RWTH Aachen University, 2013.
 
 [6] U. Loup, K. Scheibler, F. Corzilius, E. Ábrahám, and B. Becker. A symbiosis of interval constraint propagation and cylindrical algebraic decomposition. In Proc. of CADE-24, volume 7898 of LNCS, pages 193–207. Springer, 2013.
 
