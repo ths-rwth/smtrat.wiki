@@ -14,25 +14,26 @@ and f being a binary uninterpreted function with not specified domain SxS->T.
 Firstly, we show how to create real and integer valued, Boolean and uninterpreted variables:
 
 ```
- carl::Variable x = smtrat::newVariable( "x", carl::VariableType::VT_REAL );
- carl::Variable y = smtrat::newVariable( "y", carl::VariableType::VT_REAL );
- carl::Variable i = smtrat::newVariable( "i", carl::VariableType::VT_INT );
- carl::Variable b = smtrat::newVariable( "b", carl::VariableType::VT_BOOL );
- carl::Variable u = smtrat::newVariable( "u", carl::VariableType::VT_UNINTERPRETED );
- carl::Variable v = smtrat::newVariable( "v", carl::VariableType::VT_UNINTERPRETED );
- carl::Variable w = smtrat::newVariable( "w", carl::VariableType::VT_UNINTERPRETED );
+ using namespace smtrat;
+ carl::Variable x = newVariable( "x", carl::VariableType::VT_REAL );
+ carl::Variable y = newVariable( "y", carl::VariableType::VT_REAL );
+ carl::Variable i = newVariable( "i", carl::VariableType::VT_INT );
+ carl::Variable b = newVariable( "b", carl::VariableType::VT_BOOL );
+ carl::Variable u = newVariable( "u", carl::VariableType::VT_UNINTERPRETED );
+ carl::Variable v = newVariable( "v", carl::VariableType::VT_UNINTERPRETED );
+ carl::Variable w = newVariable( "w", carl::VariableType::VT_UNINTERPRETED );
 ```
 
 Uninterpreted variables, functions and function instances combined in equations or inequalities comparing them are constructed the following way.
 
 ```
- carl::Sort sortS = smtrat::newSort( "S" );
- carl::Sort sortT = smtrat::newSort( "T" );
+ carl::Sort sortS = newSort( "S" );
+ carl::Sort sortT = newSort( "T" );
  carl::UVariable uu( u, sortS );
  carl::UVariable uv( v, sortT );
  carl::UVariable uw( w, sortS );
- carl::UninterpretedFunction f = smtrat::newUF( "f", sortS, sortS, sortT );
- carl::UFInstance f1 = smtrat::newUFInstance( f, uu, uw );
+ carl::UninterpretedFunction f = newUF( "f", sortS, sortS, sortT );
+ carl::UFInstance f1 = newUFInstance( f, uu, uw );
  carl::UEquality ueqA( uv, f1, false );
  carl::UEquality ueqB( uw, uu, true );
 ```
@@ -40,41 +41,41 @@ Uninterpreted variables, functions and function instances combined in equations 
 Next we see an example how to create polynomials, which form the left-hand sides of the constraints:
 
 ```
- smtrat::Poly px( x );
- smtrat::Poly py( y );
- smtrat::Poly lhsA = px.pow(2) - py;
- smtrat::Poly lhsB = smtrat::Rational(4) * px + py - smtrat::Rational(8) * py.pow(7);
+ Poly px( x );
+ Poly py( y );
+ Poly lhsA = px.pow(2) - py;
+ Poly lhsB = Rational(4) * px + py - Rational(8) * py.pow(7);
 ```
 
 Constraints can then be constructed as follows:
 
 ```
- smtrat::ConstraintT constraintA( lhsA, carl::Relation::LESS );
- smtrat::ConstraintT constraintB( lhsB, carl::Relation::EQ );
+ ConstraintT constraintA( lhsA, carl::Relation::LESS );
+ ConstraintT constraintB( lhsB, carl::Relation::EQ );
 ```
 
 Now, we can construct the atoms of the Boolean formula
 
 ```
- smtrat::FormulaT atomA( constraintA );
- smtrat::FormulaT atomB( constraintB );
- smtrat::FormulaT atomC( b );
- smtrat::FormulaT atomD( ueqA );
- smtrat::FormulaT atomE( ueqB );
+ FormulaT atomA( constraintA );
+ FormulaT atomB( constraintB );
+ FormulaT atomC( b );
+ FormulaT atomD( ueqA );
+ FormulaT atomE( ueqB );
 ```
 
 and the formulas itself (either with a set of arguments or directly):
 
 ```
- smtrat::FormulasT subformulasA;
- subformulasA.insert( smtrat::FormulaT( carl::FormulaType::NOT, atomC ) );
+ FormulasT subformulasA;
+ subformulasA.insert( FormulaT( carl::FormulaType::NOT, atomC ) );
  subformulasA.insert( atomA );
  subformulasA.insert( atomB );
- smtrat::FormulaT phiA( carl::FormulaType::AND, std::move(subformulasA) );
- smtrat::FormulaT phiB( carl::FormulaType::NOT, atomA );
- smtrat::FormulaT phiC( carl::FormulaType::OR, phiB, atomC );
- smtrat::FormulaT phiD( carl::FormulaType::IMPLIES, phiA, phiC );
- smtrat::FormulaT phiE( carl::FormulaType::XOR, atomD, atomE );
+ FormulaT phiA( carl::FormulaType::AND, std::move(subformulasA) );
+ FormulaT phiB( carl::FormulaType::NOT, atomA );
+ FormulaT phiC( carl::FormulaType::OR, phiB, atomC );
+ FormulaT phiD( carl::FormulaType::IMPLIES, phiA, phiC );
+ FormulaT phiE( carl::FormulaType::XOR, atomD, atomE );
 ```
 
 Conjunctions and disjunctions n-ary constructors, a negation is a unary constructor and all the other Boolean operators are binary.
