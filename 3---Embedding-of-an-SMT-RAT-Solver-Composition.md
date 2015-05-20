@@ -1,5 +1,5 @@
 In this section we show how to embed a solver composed as explained
-in [here](https://github.com/smtrat/smtrat/wiki/Composing-a-Solver), e.g., using the default strategy
+in [here](https://github.com/smtrat/smtrat/wiki/5-Composing-a-Solver), e.g., using the default strategy
 solver ```RatOne```. For instance, we could embed a theory solver composed with SMT-RAT 
 into an SMT solver in order to extend its supported logics by the logics provided by SMT-RAT
 or embed an SMT solver composed with SMT-RAT into a model checker for the verification of the 
