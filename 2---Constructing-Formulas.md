@@ -1,1 +1,1 @@
-A detailed description to the formula, constraint and polynomial data structures can be found in the manual and the CArL documentation. Here are some basic facts and a small example, how to create a formula when using SMT-RAT as a library.
+A detailed description to the formula, constraint and polynomial data structures can be found in the [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) and the CArL documentation. Here are some basic facts and a small example, how to create a formula when using SMT-RAT as a library.
