@@ -15,7 +15,7 @@ The received formula of a module is the passed formula of the preceding module. 
 ### Interfaces to implement
 In the following we explain which methods must be implemented in order to fill the module's interfaces with life. All these methods are the core implementation and wrapped by the actual interfaces. This way the developer of a new module needs only to take care about the implementation of the actual procedure for the satisfiability check. All infrastructure-related actions are performed by the actual interface.
 
-* Informing about a constraint
+## Informing about a constraint
 ```
  bool MyModule::informCore( const Formula& _constraint )
  {
@@ -32,7 +32,7 @@ initialization of the data structures it uses. If the module
 can already decide whether the given constraint is not satisfiable itself, it returns \false
 otherwise true.
 
-* Adding a received formula
+## Adding a received formula
 ```
  bool MyModule::addCore( const ModuleInput::const_iterator )
  {
