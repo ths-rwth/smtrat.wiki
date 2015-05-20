@@ -7,7 +7,7 @@ We want to encourage developer of SMT compliant implementations of further proce
 * the developer only fills the core methods of a module and can make use of, e.g., the existing modules and a rich set of methods on polynomials and formulas 
 * we provide many useful features for the improvement of the implemented procedure:
  * [logging of assumptions](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#collection-of-statistics) of the satisfiability of occurring formulas to check their correctness later with other SMT solvers
- * [quality-check of generated infeasible subsets](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#collection-of-statistics) (how small is it?)
+ * [quality-check of generated infeasible subsets](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#qualityminimality-check-for-infeasible-subsets) (how small is it?)
  * [statistics collection](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#collection-of-statistics)
  * [generic infrastructure for settings](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#collection-of-statistics)
  * [built-in delta debugging](https://github.com/smtrat/smtrat/wiki/6---More-Features#delta-debugging)
