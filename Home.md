@@ -9,7 +9,7 @@ We want to encourage developer of SMT compliant implementations of further proce
  * [logging of assumptions](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#logging-and-validating-assumptions) of the satisfiability of occurring formulas to check their correctness later with other SMT solvers
  * [quality-check of generated infeasible subsets](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#qualityminimality-check-for-infeasible-subsets) (how small is it?)
  * [statistics collection](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#collection-of-statistics)
- * [generic infrastructure for settings](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#collection-of-statistics)
+ * [generic infrastructure for settings](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules#module-settings)
  * [built-in delta debugging](https://github.com/smtrat/smtrat/wiki/6---Further-Features#delta-debugging)
 
 SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy specifying how to combine modules to a theory or SMT solver. The strategy specifies dynamically which modules have to solve a given formula, involving the formula's properties and the solving history.
