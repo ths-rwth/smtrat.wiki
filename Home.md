@@ -1,7 +1,7 @@
 SMT-RAT is an open source C++ toolbox for strategic and parallel [SMT solving](http://en.wikipedia.org/wiki/Satisfiability_modulo_theories) consisting of a collection of
 SMT compliant implementations of methods for solving quantifier-free (non)linear real and integer arithmetic ([QF_LRA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_LIA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_NRA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_NIA](http://smtlib.cs.uiowa.edu/logics.shtml)) formulas, we refer to as modules. These modules can be combined to (1) an SMT solver or (2) a theory solver in order to extend the supported logics of an existing SMT solver by the supported logics of SMT-RAT. Further modules for closed quantifier-free formulas over the theory of fixed-size bitvectors ([QF_BV](http://smtlib.cs.uiowa.edu/logics.shtml)) and quantifier-free formulas built over a signature of uninterpreted sort and function symbols ([QF_UF](http://smtlib.cs.uiowa.edu/logics.shtml)) as well as combinations of these logics with already supported logics ([QF_UFLRA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_UFLIA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_UFNRA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_UFNIA](http://smtlib.cs.uiowa.edu/logics.shtml)) are in progress.
 
-We want to encourage developer of SMT compliant implementations of further procedures in the supported or other logics to use SMT-RAT as an SMT solving environment. We tailored everything exactly towards this goal, for instance:
+We want to encourage developer of SMT compliant implementations of further procedures (for the supported or other logics) to use SMT-RAT as an SMT solving environment. We have tailored everything exactly towards this goal, for instance:
 
 * the creation, integration and usage of a new module can be achieved automatically
 * the developer only fills the core methods of a module and can make use of, e.g., the existing modules and a rich set of methods on polynomials and formulas 
@@ -17,6 +17,6 @@ SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy
 
 * You can either follow this wiki,
 
-* read our comprehensive [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or
+* read our [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or
 
 * use the doxygen-generated [documentation](http://smtrat.github.io/).
