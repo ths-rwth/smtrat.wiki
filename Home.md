@@ -1,5 +1,5 @@
 SMT-RAT is an open source C++ toolbox for strategic and parallel [SMT solving](http://en.wikipedia.org/wiki/Satisfiability_modulo_theories) consisting of a collection of
-SMT-compliant implementations of methods for solving quantifier-free (non)linear real and integer arithmetic (QF_LRA, QF_LIA, QF_NRA, QF_NIA) formulas, we refer to as modules. These modules can be 
+SMT-compliant implementations of methods for solving quantifier-free (non)linear real and integer arithmetic ([QF_LRA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_LIA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_NRA](http://smtlib.cs.uiowa.edu/logics.shtml), [QF_NIA](http://smtlib.cs.uiowa.edu/logics.shtml)) formulas, we refer to as modules. These modules can be 
 combined to (1) an SMT solver or (2) a theory solver in order to extend the supported logics of an
 existing SMT solver by the supported logics of SMT-RAT. 
 
