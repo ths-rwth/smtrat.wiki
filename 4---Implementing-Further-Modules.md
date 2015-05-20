@@ -129,11 +129,11 @@ This method stores all collected assumptions to the file ```assumptions.smt2```,
 
 ### Quality/Minimality check for infeasible subsets
 ```void checkInfSubsetForMinimality
-(
-    vector<FormulasT>::const_iterator,
-    const string&,
-    unsigned
-) const
+ (
+     vector<FormulasT>::const_iterator,
+     const string&,
+     unsigned
+ ) const
 ```
 This method checks the infeasible subset at the given position for minimality, that is it checks whether there is a subset of it having maximally $n$ elements less while still being infeasible. As for some approaches it is computationally to hard to provide always a minimal infeasible subset, they rather provide infeasible subsets not necessarily being minimal. This method helps to analyze how close the size of the encountered infeasible subsets is to a minimal one.
 
@@ -145,11 +145,11 @@ If the script ```writeModule.py``` for the creation of a new module is called wi
 
 Within the implementation of the module, its settings can then be accessed using its template parameter ```Settings```. If, for instance, we want to change the control flow of the implemented procedure in the new module depending on a setting ```mySetting``` being ```true```, we write the following:
 ```
-..
-if(Settings::mySettings)
-{
-    ..
-}
-..
+ ..
+ if(Settings::mySettings)
+ {
+     ..
+ }
+ ..
 ```
 This methodology assures that the right control flow is chosen during compilation and, hence, before runtime. 
