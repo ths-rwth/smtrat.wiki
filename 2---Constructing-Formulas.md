@@ -5,8 +5,10 @@ A formula is stored as a directed acyclic graph, where the intermediate nodes re
 A formula being a leave wraps the corresponding objects representing a Boolean variable, a constraint or an uninterpreted equality. A Boolean combination of Boolean variables, constraints and uninterpreted equalities consists of a Boolean operator and the sub-formulas it interconnects. For this purpose we either firstly create a set of formulas containing all sub-formulas and then construct the Formula or (if the formula shall not have more than three sub-formulas) construct the formula directly passing the operator and sub-formulas. Formulas, constraints and uninterpreted equalities are non-mutable, once they are constructed.
 
 We give a small example constructing the formula 
+![](https://github.com/smtrat/smtrat/blob/master/manual/graphics/nra_formula.png)
 
 with the Boolean variable b and the real-valued variables x and y, for demonstration. Furthermore, we construct the QF_UF formula
+![](https://github.com/smtrat/smtrat/blob/master/manual/graphics/uf_formula.png)
 
 with u, v and w being uninterpreted variables of not specified domains S and T, respectively,
 and f being a binary uninterpreted function with not specified domain SxS->T.
