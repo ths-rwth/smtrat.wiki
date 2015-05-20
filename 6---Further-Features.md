@@ -3,7 +3,7 @@ Delta debugging describes a generic debugging approach based on automated testin
 
 This approach only works, if the transformation rules can neither be chained to form a loop, nor continue infinitely. Usually, as the ultimate goal is a minimal example that triggers some bug, all transformation rules are designed to make the input _smaller_, in one way or another.
 
-This approach has proven to be very valuable in the context of SAT and SMT solving. However, existing delta debugging tools [1] needed a preprocessed input and manual restarts to achieve a fix-point, hence, we decided to include our own delta debugging tool, ```delta```, in SMT-RAT. It can be used completely independent of SMT-RAT and is built to be as generic as possible, but focuses on programs operating on SMT-LIB files. It has some knowledge of the semantics of the corresponding logics, but only operates on nodes. Any SMT-LIB construct, that is either a constant or a braced expression, is a node.
+This approach has proven to be very valuable in the context of SAT and SMT solving. However, existing delta debugging tools [8] needed a preprocessed input and manual restarts to achieve a fix-point, hence, we decided to include our own delta debugging tool, ```delta```, in SMT-RAT. It can be used completely independent of SMT-RAT and is built to be as generic as possible, but focuses on programs operating on SMT-LIB files. It has some knowledge of the semantics of the corresponding logics, but only operates on nodes. Any SMT-LIB construct, that is either a constant or a braced expression, is a node.
 
 The actual transformation rules are implemented in ```operations.h``` and are enabled in the constructor of the ```Producer``` class. The implemented rules are rather simple: removing a node, replacing a node by a child node, simplifying a number, replacing a symbol by a constant or eliminating a let expression. These transformations are designed such that they can be extended easily. For a given input ```delta``` applies each transformation to each node. Each application may produce arbitrarily many _candidate inputs_ which are then tested. The first candidate that provokes the error is then adopted, the other candidates are rejected.
 
@@ -20,3 +20,7 @@ There are a couple of other arguments that are documented in the help:
 ```
  ./delta --help
 ```
+
+## Bibliography
+
+[8] A. Niemetz and A. Biere. ddsmt: A delta debugger for the smt-lib v2 format. In SMT Workshop 2013 11th International Workshop on Satisfiability Modulo Theories, 2013.
