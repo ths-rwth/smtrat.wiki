@@ -17,6 +17,12 @@ SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy
 ## Documentation
 
 * You can either follow this wiki,
+ 1. [System Architecture](https://github.com/smtrat/smtrat/wiki/1---System-Architecture)
+ 2. [Constructing Formulas](https://github.com/smtrat/smtrat/wiki/2---Constructing-Formulas)
+ 3. [Embedding of an SMT-RAT Solver Composition](https://github.com/smtrat/smtrat/wiki/3---Embedding-Of-An-SMT-RAT-Solver-Composition)
+ 4. [Implementing Further Modules](https://github.com/smtrat/smtrat/wiki/4---Implementing-Further-Modules)
+ 5. [Composing a Solver](https://github.com/smtrat/smtrat/wiki/5---Composing-A-Solver)
+ 6. [Further Features](https://github.com/smtrat/smtrat/wiki/6---Further-Features)
 
 * read our [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or
 
