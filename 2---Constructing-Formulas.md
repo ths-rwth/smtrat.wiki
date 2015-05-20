@@ -13,19 +13,19 @@ and f being a binary uninterpreted function with not specified domain SxS->T.
 
 Firstly, we show how to create real and integer valued, Boolean and uninterpreted variables:
 
-```carl::Variable x = smtrat::newVariable( "x", carl::VariableType::VT_REAL );
+```carl::Variable x = smtrat::newVariable( "x", carl::VariableType::VT_REAL );```
 
-carl::Variable y = smtrat::newVariable( "y", carl::VariableType::VT_REAL );
+```carl::Variable y = smtrat::newVariable( "y", carl::VariableType::VT_REAL );```
 
-carl::Variable i = smtrat::newVariable( "i", carl::VariableType::VT_INT );
+```carl::Variable i = smtrat::newVariable( "i", carl::VariableType::VT_INT );```
 
-carl::Variable b = smtrat::newVariable( "b", carl::VariableType::VT_BOOL );
+```carl::Variable b = smtrat::newVariable( "b", carl::VariableType::VT_BOOL );```
 
-carl::Variable u = smtrat::newVariable( "u", carl::VariableType::VT_UNINTERPRETED );
+```carl::Variable u = smtrat::newVariable( "u", carl::VariableType::VT_UNINTERPRETED );```
 
-carl::Variable v = smtrat::newVariable( "v", carl::VariableType::VT_UNINTERPRETED );
+```carl::Variable v = smtrat::newVariable( "v", carl::VariableType::VT_UNINTERPRETED );```
 
-carl::Variable w = smtrat::newVariable( "w", carl::VariableType::VT_UNINTERPRETED );```
+```carl::Variable w = smtrat::newVariable( "w", carl::VariableType::VT_UNINTERPRETED );```
 
 Uninterpreted variables, functions and function instances combined in equations or inequalities comparing them are constructed the following way.
 
