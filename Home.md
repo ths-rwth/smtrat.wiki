@@ -11,8 +11,8 @@ given formula, involving the formula's properties and the solving history.
 
 ### Documentation
 
-* You can either further follow this wiki,
+* You can either follow this wiki,
 
-* we provide also a comprehensive [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or
+* read our comprehensive [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or
 
 * use the doxygen-generated [documentation](http://smtrat.github.io/).
