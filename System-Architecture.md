@@ -27,7 +27,7 @@ The manager holds the strategy and the SMT solver's input formula f_in. Initiall
 
 ### Procedures implemented as modules
 (this might be outdated)
-The heart of an SMT solver usually forms a SAT solver. In SMT-RAT, the module SATModule abstracts rcv(SATModule) to propositional logic and uses the efficient SAT solver [minisat](http://minisat.se/MiniSat.html)[3] to find a Boolean assignment of the abstraction. It invokes **runBackends** where pas(SATModule) contains the constraints abstracted by the assigned Boolean variables in a less-lazy fashion[7]. The LRAModule implements the Simplex method equipped with branch-and-bound and cutting-plane procedures as presented in \cite{DM06}. We apply it on the linear constraints of any conjunction of \supportedLogics constraints. For a conjunction of nonlinear constraints \smtrat provides the modules GBModule, VSModule and CADModule, implementing Gröbner bases[5], virtual substitution[1] and cylindrical algebraic decomposition[6] procedures, respectively. Moreover, the module ICPModule uses ICP similar as presented in[4], lifting splitting decisions and contraction lemmas to a preceding SATModule and harnessing other modules for nonlinear conjunctions of constraints as backends. The exact procedure is going to be published. The module CNFerModule invokes **runBackends** on pas(CNFerModule) being the CNF of rcv(CNFerModule), and the module PreprocessingModule performs some preprocessing based on factorizations and sum-of-square decompositions of polynomials.
+The heart of an SMT solver usually forms a SAT solver. In SMT-RAT, the module SATModule abstracts rcv(SATModule) to propositional logic and uses the efficient SAT solver [minisat](http://minisat.se/MiniSat.html)[3] to find a Boolean assignment of the abstraction. It invokes **runBackends** where pas(SATModule) contains the constraints abstracted by the assigned Boolean variables in a less-lazy fashion[7]. The LRAModule implements the Simplex method equipped with branch-and-bound and cutting-plane procedures as presented in [2]. We apply it on the linear constraints of any conjunction of \supportedLogics constraints. For a conjunction of nonlinear constraints \smtrat provides the modules GBModule, VSModule and CADModule, implementing Gröbner bases[5], virtual substitution[1] and cylindrical algebraic decomposition[6] procedures, respectively. Moreover, the module ICPModule uses ICP similar as presented in[4], lifting splitting decisions and contraction lemmas to a preceding SATModule and harnessing other modules for nonlinear conjunctions of constraints as backends. The exact procedure is going to be published. The module CNFerModule invokes **runBackends** on pas(CNFerModule) being the CNF of rcv(CNFerModule), and the module PreprocessingModule performs some preprocessing based on factorizations and sum-of-square decompositions of polynomials.
 
 ***
 
@@ -38,9 +38,15 @@ The heart of an SMT solver usually forms a SAT solver. In SMT-RAT, the module SA
 ### Bibliography
 
 [1] F. Corzilius and E. Ábrahám. Virtual substitution for SMT solving. In Proc. of FCT’11, volume 6914 of LNCS, pages 360–371. Springer, 2011.
+
 [2] B. Dutertre and L. de Moura. A fast linear-arithmetic solver for DPLL(T). In Proc. of CAV’06, volume 4144 of LNCS, pages 81–94. Springer, 2006.
+
 [3] N. Eén and N. Sörensson. An extensible sat-solver. In Proc. of SAT’03, volume 2919 of LNCS, pages 502–518. Springer, 2004.
+
 [4] S. Gao, M. K. Ganai, F. Ivancic, A. Gupta, S. Sankaranarayanan, and E. M. Clarke. Integrating ICP and LRA solvers for deciding nonlinear real arithmetic problems. In Proc. of FMCAD’10, pages 81–89. IEEE, 2010.
+
 [5] S. Junges, U. Loup, F. Corzilius, and E. A ́brah ́am. On Gr ̈obner bases in the context of satisfiability-modulo-theories solving over the real numbers. Technical Report AIB-2013-08, RWTH Aachen University, 2013.
+
 [6] U. Loup, K. Scheibler, F. Corzilius, E. Ábrahám, and B. Becker. A symbiosis of interval constraint propagation and cylindrical algebraic decomposition. In Proc. of CADE-24, volume 7898 of LNCS, pages 193–207. Springer, 2013.
+
 [7] R. Sebastiani. Lazy Satisfiability Modulo Theories. Journal on Satisfiability, Boolean Modeling and Computation, 3:141–224, 2007.
