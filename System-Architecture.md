@@ -33,6 +33,14 @@ The heart of an SMT solver usually forms a SAT solver. In SMT-RAT, the module SA
 
 ### Infeasible subsets and lemmas
 
+Infeasible subsets and lemmas, which contain only formulas from
+pas(SATModule) of a preceding SATModule, prune its Boolean search space and hence the number of theory calls. 
+Smaller infeasible subsets are usually more advantageous, because they make larger cuts 
+in the search space. We call lemmas containing new constraints _inventive lemmas_ (_non-inventive_ otherwise). They might enlarge the Boolean search space, but they can reduce the complexity of later theory calls.
+When using inventive lemmas, it is important to ensure that the set possible
+constraints introduced in such lemmas is finite for a given module and a given 
+input formula. Otherwise, the termination of this procedure cannot be guaranteed. In general, any module might contribute lemmas and all preceding modules in the solving hierarchy can directly involve them in their search for satisfiability.
+
 ***
 
 ### Bibliography
