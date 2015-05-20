@@ -1,7 +1,9 @@
-SMT-RAT consists of a collection of SMT compliant implementations for formulas of the supported logics, we refer to as modules. These modules can be combined to an SMT solver:
+SMT-RAT consists of a collection of SMT compliant implementations for formulas of the supported logics, we refer to as modules. 
+
+1.) Modules can be combined to an SMT solver:
 ![](https://github.com/smtrat/smtrat/blob/master/manual/graphics/framework_smt_solver.png)
 
-or a theory solver in order to extend the supported logics of an existing SMT solver:
+2.) Modules can be combined to a theory solver in order to extend the supported logics of an existing SMT solver:
 ![](https://github.com/smtrat/smtrat/blob/master/manual/graphics/framework_theory_solver.png)
 
 A [module](https://github.com/smtrat/smtrat/wiki/System-Architecture#module) fixes a common interface for the SMT compliant implementations of procedures to tackle the satisfiability question of the supported logics of SMT-RAT. They can then be composed to a solver according to a user defined [strategy](https://github.com/smtrat/smtrat/wiki/System-Architecture#strategy). A [manager](https://github.com/smtrat/smtrat/wiki/System-Architecture#manager) maintains their allocation to _solving tasks_ according to the strategy and provides the API, including the parsing of an [SMT-LIB](http://smtlib.cs.uiowa.edu/language.shtml) input file.
@@ -16,7 +18,7 @@ A module _m_ holds a set of formulas, called its _set of received formulas_ and 
 ***
 
 ### Strategy
-SMT-RAT allows a user to decide how to compose the modules. For this purpose we provide a graphical user interface, where the user can create a strategy specifying this composition. A strategy is a directed tree _T:=(V, E)_ with a set _V_ of modules as nodes and E being a subset of _VxOxSxV_, with _O_ being the set of _conditions_ and _S_ being the set of _priority values_. A condition is an arbitrary Boolean combination of formula properties, such as propositions about the Boolean structure of the formula, e.g., whether it is in conjunctive normal form (CNF), about the constraints, e.g., whether it contains equations, or about the polynomials, e.g., whether they are linear. Furthermore, each edge carries a unique priority value from _S={1, .., |E|}_.
+SMT-RAT allows a user to decide how to compose the modules. For this purpose we provide a graphical user interface, where the user can create a strategy specifying this composition. A strategy is a directed tree _T:=(V, E)_ with a set _V_ of modules as nodes and _E_ being a subset of _VxOxSxV_, with _O_ being the set of _conditions_ and _S_ being the set of _priority values_. A condition is an arbitrary Boolean combination of formula properties, such as propositions about the Boolean structure of the formula, e.g., whether it is in conjunctive normal form (CNF), about the constraints, e.g., whether it contains equations, or about the polynomials, e.g., whether they are linear. Furthermore, each edge carries a unique priority value from _S={1, .., |E|}_.
 
 ***
 
