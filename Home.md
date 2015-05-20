@@ -11,9 +11,7 @@ We want to encourage developer of SMT compliant implementations of further proce
  * statistics collection
  * built-in delta debugging
 
-SMT-RAT provides a graphical user interface for the creation of a strategy of such
-module combinations. It specifies dynamically which modules have to solve a 
-given formula, involving the formula's properties and the solving history.
+SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy specifying how to combine modules to a theory or SMT solver. The strategy specifies dynamically which modules have to solve a given formula, involving the formula's properties and the solving history.
 
 ### Documentation
 
