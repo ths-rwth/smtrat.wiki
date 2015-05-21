@@ -30,4 +30,4 @@ SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy
 
 ## Installation
 
-Look either into the [README](https://github.com/smtrat/smtrat/blob/master/README), the [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or [here](http://smtrat.github.io/getting_started.html).
+Look either into the [README](https://github.com/smtrat/smtrat), the [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or [here](http://smtrat.github.io/getting_started.html).
