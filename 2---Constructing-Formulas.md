@@ -45,7 +45,7 @@ Next we see an example how to create polynomials, which form the left-hand sides
  Poly px( x );
  Poly py( y );
  Poly lhsA = px.pow(2) - py;
- Poly lhsB = Rational(4) * px + py - Rational(8) * py.pow(7);
+ Poly lhsB = Rational(4) * px + py - Rational(8) * py.pow(2);
 ```
 
 Constraints can then be constructed as follows:
