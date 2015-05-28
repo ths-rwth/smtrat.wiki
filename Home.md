@@ -29,5 +29,94 @@ SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy
 * use the doxygen-generated [documentation](http://smtrat.github.io/).
 
 ## Installation
+For Linux and Mac OS 64 Bit machines, executable binaries of SMT-RAT with four different strategies can be found [here](https://github.com/smtrat/smtrat/releases).
 
-Look either into the [README](https://github.com/smtrat/smtrat), the [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf) or [here](http://smtrat.github.io/getting_started.html).
+For the installation of SMT-RAT look either into the [README](https://github.com/smtrat/smtrat), the [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf), [here](http://smtrat.github.io/getting_started.html) or follow these instructions:
+
+Download a stable release of SMT-RAT [here](https://github.com/smtrat/smtrat/releases) or clone the newest (possibly non-stable) version of SMT-RAT:
+
+```git clone https://github.com/smtrat/smtrat.git```
+
+### Prerequisites
+ * A C++ Compiler with c++11x capabilities. We assume GCC 4.8 or higher.
+ * The build system CMake: http://www.cmake.org/ (only for building the library)
+ * The library CArL: https://github.com/smtrat/carl (formula and polynomial data structures and basic operation)
+
+### Optional dependencies
+ * The library GiNaC: http://www.ginac.de/ (if usage of polynomial factorization is enabled, which is recommended for NIA and NRA)
+ * The documentation build system Doxygen: http://www.stack.nl/~dimitri/doxygen/ 
+ * The build system Ant: http://ant.apache.org/ (only for building the gui)
+ * A Java development environment >= 1.6: http://www.oracle.com/technetwork/java/index.html (only for building the gui)
+
+
+### How to build the project including library and the binary (solver)
+Create a separate build directory.
+```
+ mkdir build
+ cd build
+```
+
+Configure using cmake.
+```
+ cmake ..
+```
+
+For an interactive user interface with more options.
+```
+ ccmake ..
+```
+
+
+Build the project, in particular, build the solver smtrat.
+```
+ make
+```
+
+### Other targets to build
+Show a list of possible targets.
+```
+ make help
+```
+
+Force the build system to re-build everything.
+```
+ make clean
+```
+
+Install library to the specified (adjust via ccmake) system directory.
+```
+ make install
+```
+
+Make the java-based GUI.
+```
+ make build-gui
+```
+
+Make/run the java-based GUI.
+```
+ make run-gui
+```
+
+Construct a package of the project. 
+```
+ make package
+```
+
+Build the project API documentation.
+```
+ make doc
+```
+
+### Run the solver
+The excecutable solver smtrat can be found in the build directory. It accepts ```.smt2``` files as described by [smtlib](http://www.smtlib.org/).
+
+For more information, run 
+```
+ ./smtrat --help
+``` 
+
+To run the solver on an inputfile ```input.smt2``` run 
+```
+ ./smtrat input.smt2
+```
