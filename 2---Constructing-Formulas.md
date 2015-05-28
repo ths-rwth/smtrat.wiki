@@ -2,7 +2,7 @@ A detailed description of the formula, constraint and polynomial data structures
 
 A formula is stored as a directed acyclic graph, where the intermediate nodes represent the Boolean operations on the sub-formulas represented by the successors of this node. The leaves (nodes without successor) contain either a Boolean variable, a constraint or an uninterpreted equality. Equal formulas, that is formulas being leaves and containing the same element or formulas representing the same operation on the same sub-formulas, are stored only once.
 
-A formula being a leave wraps the corresponding objects representing a Boolean variable, a constraint or an uninterpreted equality. A Boolean combination of Boolean variables, constraints and uninterpreted equalities consists of a Boolean operator and the sub-formulas it interconnects. For this purpose we either firstly create a set of formulas containing all sub-formulas and then construct the Formula or (if the formula shall not have more than three sub-formulas) construct the formula directly passing the operator and sub-formulas. Formulas, constraints and uninterpreted equalities are non-mutable, once they are constructed.
+A formula being a leaf wraps the corresponding objects representing a Boolean variable, a constraint or an uninterpreted equality. A Boolean combination of Boolean variables, constraints and uninterpreted equalities consists of a Boolean operator and the sub-formulas it interconnects. For this purpose we either firstly create a set of formulas containing all sub-formulas and then construct the Formula or (if the formula shall not have more than three sub-formulas) construct the formula directly passing the operator and sub-formulas. Formulas, constraints and uninterpreted equalities are non-mutable, once they are constructed.
 
 We give a small example constructing the formula 
 ![](https://github.com/smtrat/smtrat/blob/master/manual/graphics/nra_formula.png)
@@ -13,13 +13,12 @@ with the Boolean variable _b_ and the real-valued variables _x_ and _y_, for dem
 with _u_, _v_ and w being uninterpreted variables of not specified domains _S_ and _T_, respectively,
 and _f_ being a binary uninterpreted function with not specified domain _SxS->T_.
 
-Firstly, we show how to create real and integer valued, Boolean and uninterpreted variables:
+Firstly, we show how to create real valued (integer valued analogously with carl::VariableType::VT_INT), Boolean and uninterpreted variables:
 
 ```
  using namespace smtrat;
  carl::Variable x = newVariable( "x", carl::VariableType::VT_REAL );
  carl::Variable y = newVariable( "y", carl::VariableType::VT_REAL );
- carl::Variable i = newVariable( "i", carl::VariableType::VT_INT );
  carl::Variable b = newVariable( "b", carl::VariableType::VT_BOOL );
  carl::Variable u = newVariable( "u", carl::VariableType::VT_UNINTERPRETED );
  carl::Variable v = newVariable( "v", carl::VariableType::VT_UNINTERPRETED );
