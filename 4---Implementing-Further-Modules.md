@@ -50,7 +50,7 @@ Removes the formula at the given position from the received formula. Everything,
  }
 ```
 Implements the actual satisfiability check of the conjunction of formulas, which are in the received formula.
-There are three options how this module can answer: it either determines that the received formula is satisfiable and returns ```True```, it determines unsatisfiability and returns ```False```, or it cannot give a conclusive answer and returns ```Unknown```. A module has also the opportunity to reason about the conflicts occurred, if it determines unsatisfiability. For this purpose it has store at least one infeasible subsets of the set of so far received formulas. If the method ```check``` is called with its argument being ```false```, this module is allowed to omit hard obstacles during solving at the cost of returning ```Unknown``` in more cases, we refer to as a _lightweight check_.
+There are three options how this module can answer: it either determines that the received formula is satisfiable and returns ```True```, it determines unsatisfiability and returns ```False```, or it cannot give a conclusive answer and returns ```Unknown```. A module has also the opportunity to reason about the conflicts occurred, if it determines unsatisfiability. For this purpose it has to store at least one infeasible subset of the set of so far received formulas. If the method ```check``` is called with its argument being ```false```, this module is allowed to omit hard obstacles during solving at the cost of returning ```Unknown``` in more cases, we refer to as a _lightweight check_.
 
 ### Updating the model/satisfying assignment
 ```
