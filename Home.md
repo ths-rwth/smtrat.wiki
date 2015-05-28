@@ -29,7 +29,7 @@ SMT-RAT provides a graphical user interface (GUI) for the creation of a strategy
 * use the doxygen-generated [documentation](http://smtrat.github.io/).
 
 ## Installation
-For Linux and Mac OS 64 Bit machines, executable binaries of SMT-RAT with four different strategies can be found [here](https://github.com/smtrat/smtrat/releases).
+For Linux and Mac OS 64 Bit machines, executable binaries of SMT-RAT with four different strategies can be found [here](https://github.com/smtrat/smtrat/releases). Examples of SMT-LIB files can be found at the [SMT-LIB webpages](http://smt-lib.org/) or [here](https://github.com/smtrat/smtrat/releases).
 
 For the installation of SMT-RAT look either into the [README](https://github.com/smtrat/smtrat), the [manual](https://github.com/smtrat/smtrat/blob/master/manual/manual_smtrat-2.0.0.pdf), [here](http://smtrat.github.io/getting_started.html) or follow these instructions:
 
