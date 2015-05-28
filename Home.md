@@ -49,7 +49,7 @@ Download a stable release of SMT-RAT [here](https://github.com/smtrat/smtrat/rel
  * A Java development environment >= 1.6: http://www.oracle.com/technetwork/java/index.html (only for building the gui)
 
 
-### How to build the project including library and the binary (solver)
+### How to build the project including library and the solver
 Create a separate build directory.
 ```
  mkdir build
@@ -67,7 +67,7 @@ For an interactive user interface with more options.
 ```
 
 
-Build the project, in particular, build the solver smtrat.
+Build the project, in particular, build the solver ```smtrat```.
 ```
  make
 ```
