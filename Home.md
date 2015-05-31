@@ -38,7 +38,7 @@ Download a stable release of SMT-RAT [here](https://github.com/smtrat/smtrat/rel
 ```git clone https://github.com/smtrat/smtrat.git```
 
 ### Prerequisites
- * A C++ Compiler with c++11x capabilities. We assume GCC 4.8 or higher.
+ * A C++ compiler with c++11x capabilities. We assume GCC 4.8 or higher.
  * The build system CMake: http://www.cmake.org/ (only for building the library)
  * The library CArL: https://github.com/smtrat/carl (formula and polynomial data structures and basic operation)
 
