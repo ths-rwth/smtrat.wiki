@@ -38,12 +38,12 @@ Download a stable release of SMT-RAT [here](https://github.com/smtrat/smtrat/rel
 ```git clone https://github.com/smtrat/smtrat.git```
 
 ### Prerequisites
- * A C++ compiler with c++11x capabilities. We assume GCC 4.8 or higher.
+ * A C++ compiler with C++11x capabilities. We assume GCC 4.8 or higher.
  * The build system CMake: http://www.cmake.org/ (only for building the library)
  * The library CArL: https://github.com/smtrat/carl (formula and polynomial data structures and basic operation)
 
 ### Optional dependencies
- * The library GiNaC: http://www.ginac.de/ (if usage of polynomial factorization is enabled, which is recommended for NIA and NRA)
+ * The library GiNaC: http://www.ginac.de/ (if usage of polynomial factorization is enabled, which is recommended for solving QF_NRA and QF_NIA formulas with SMT-RAT)
  * The documentation build system Doxygen: http://www.stack.nl/~dimitri/doxygen/ 
  * The build system Ant: http://ant.apache.org/ (only for building the gui)
  * A Java development environment >= 1.6: http://www.oracle.com/technetwork/java/index.html (only for building the gui)
