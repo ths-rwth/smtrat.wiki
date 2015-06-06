@@ -109,7 +109,7 @@ Build the project API documentation.
 ```
 
 ### Run the solver
-The excecutable solver smtrat can be found in the build directory. It accepts ```.smt2``` files as described by [smtlib](http://www.smtlib.org/).
+The excecutable solver smtrat can be found in the build directory. It accepts ```.smt2``` files as described by [SMT-LIB](http://www.smtlib.org/).
 
 For more information, run 
 ```
