@@ -1,6 +1,8 @@
 The following experimental results are obtained on a 2.1 GHz AMD and the solving times are listed in seconds, where the timeout is set to 200 seconds. We compared with z3 (version 4.3).
 
-<table style="width:100%">
+### Quantifier-free non-linear real arithmetic (QF_NRA)
+
+<table style="width:100%;font-size:4px">
   <tr></tr>
   <tr>
     <th></th>
@@ -84,6 +86,23 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
   <tr><td>- unsat</td>
     <td align="right">16</td><td align="right">&lt;1.0</td>
     <td align="right">27</td><td align="right">1.3</td>
+  </tr>
+</table>
+
+### Quantifier-free non-linear integer arithmetic (QF_NIA)
+
+<table style="width:100%;font-size:4px">
+  <tr></tr>
+  <tr>
+    <th></th>
+    <th colspan="2" align="center">SMT-RAT</th>
+    <th colspan="2" align="center">z3</th>
+  </tr>
+  <tr></tr>
+  <tr>
+    <th>Benchmark <p> (#examples)</th>
+    <th align="center">solved <p> instances</h><th align="center">solving <p> time</th>
+    <th align="center">solved <p> instances</h><th align="center">solving <p> time</th>
   </tr>
   <tr><td><b>AProve</b> (8829)</td>
     <td align="right">80.3%</td><td align="right">6128.4</td>
