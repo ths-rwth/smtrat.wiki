@@ -1,4 +1,4 @@
-The following experimental results are obtained on a 2.1 GHz AMD and the solving times are listed in seconds, where the timeout is set to 200 seconds. We compared with z3 (version 4.3).
+The following experimental results are obtained on a 2.1 GHz AMD and the solving times are listed in seconds, where the timeout is set to 200 seconds. We compared with Redlog (version 3.06) and Z3 (version 4.3).
 
 ### Quantifier-free non-linear real arithmetic (QF_NRA)
 
