@@ -2,6 +2,8 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
 
 ### Quantifier-free non-linear real arithmetic (QF_NRA)
 
+## Results
+
 <table style="width:100%;font-size:4px">
   <tr></tr>
   <tr>
@@ -189,7 +191,72 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
   </tr>
 </table>
 
+## Statistics
+
+<table style="width:100%;font-size:4px">
+  <tr></tr>
+  <tr>
+    <th> <p> benchmark <p> </th>
+    <th align="center">average <p> total <p> degree</th>
+    <th align="center">average <p> number of <p> variables</th>
+    <th align="center">average <p> Boolean <p> complexity</th>
+    <th align="center">maximal <p> total <p> degree</th>
+    <th align="center">maximal <p> number of <p> variables</th>
+    <th align="center">maximal <p> Boolean <p> complexity</th>
+  </tr>
+  <tr><td><b>Hong</b></td>
+    <td align="right">10</td>
+    <td align="right">10</td>
+    <td align="right">1</td>
+    <td align="right">20</td>
+    <td align="right">20</td>
+    <td align="right">1</td>
+  </tr>
+  <tr><td><b>Keymaera</b></td>
+    <td align="right">2</td>
+    <td align="right">9</td>
+    <td align="right">5</td>
+    <td align="right">12</td>
+    <td align="right">54</td>
+    <td align="right">252</td>
+  </tr>
+  <tr><td><b>Kissing</b></td>
+    <td align="right">2</td>
+    <td align="right">36</td>
+    <td align="right">1</td>
+    <td align="right">2</td>
+    <td align="right">100</td>
+    <td align="right">1</td>
+  </tr>
+  <tr><td><b>Meti-Tarski</b></td>
+    <td align="right">6</td>
+    <td align="right">3</td>
+    <td align="right">1</td>
+    <td align="right">44</td>
+    <td align="right">8</td>
+    <td align="right">9</td>
+  </tr>
+  <tr><td><b>Witness</b></td>
+    <td align="right">3</td>
+    <td align="right">3</td>
+    <td align="right">1</td>
+    <td align="right">4</td>
+    <td align="right">4</td>
+    <td align="right">1</td>
+  </tr>
+  <tr><td><b>Zankl</b></td>
+    <td align="right">3</td>
+    <td align="right">82</td>
+    <td align="right">1</td>
+    <td align="right">7</td>
+    <td align="right">884</td>
+    <td align="right">1</td>
+  </tr>
+</table>
+
 ### Quantifier-free non-linear integer arithmetic (QF_NIA)
+
+## Results
 
 <table style="width:100%;font-size:4px">
   <tr></tr>
@@ -204,7 +271,7 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
   </tr>
   <tr></tr>
   <tr>
-    <th>Benchmark <p> (#examples)</th>
+    <th>benchmark <p> (#examples)</th>
     <th align="center">solved <p> instances</h><th align="center">solving <p> time</th>
     <th align="center">solved <p> instances</h><th align="center">solving <p> time</th>
     <th align="center">solved <p> instances</h><th align="center">solving <p> time</th>
@@ -261,3 +328,35 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
     <td align="right">93</td><td align="right">28.6</td>
   </tr>
 </table>
+
+## Statistics
+
+<table style="width:100%;font-size:4px">
+  <tr></tr>
+  <tr>
+    <th> <p> benchmark <p> </th>
+    <th align="center">average <p> total <p> degree</th>
+    <th align="center">average <p> number of <p> variables</th>
+    <th align="center">average <p> Boolean <p> complexity</th>
+    <th align="center">maximal <p> total <p> degree</th>
+    <th align="center">maximal <p> number of <p> variables</th>
+    <th align="center">maximal <p> Boolean <p> complexity</th>
+  </tr>
+  <tr><td><b>AProve</b></td>
+    <td align="right">2</td>
+    <td align="right">14</td>
+    <td align="right">1</td>
+    <td align="right">15</td>
+    <td align="right">985</td>
+    <td align="right">1</td>
+  </tr>
+  <tr><td><b>Calypto</b></td>
+    <td align="right">2</td>
+    <td align="right">26</td>
+    <td align="right">36</td>
+    <td align="right">18</td>
+    <td align="right">172</td>
+    <td align="right">297</td>
+  </tr>
+</table>
+
