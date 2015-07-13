@@ -175,8 +175,8 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
     <td align="right">15</td><td align="right">15.8</td>
     <td align="right">26</td><td align="right">80.4</td>
     <td align="right">27</td><td align="right">156.0</td>
-    <td align="right">-</td><td align="right">-</td>
     <td align="right">61</td><td align="right">266.3</td>
+    <td align="right">-</td><td align="right">-</td>
   </tr><tr></tr>
   <tr><td>- unsat</td>
     <td align="right">18</td><td align="right">172.9</td>
