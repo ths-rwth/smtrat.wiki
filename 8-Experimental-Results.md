@@ -1,8 +1,8 @@
 The following experimental results are obtained on a 2.1 GHz AMD and the solving times are listed in seconds, where the timeout is set to 200 seconds. We compared with Redlog (version 3.06) and Z3 (version 4.3).
 
-# Quantifier-free non-linear real arithmetic (QF_NRA)
+## Quantifier-free non-linear real arithmetic (QF_NRA)
 
-## Results
+### Results
 
 <table style="width:100%;font-size:4px">
   <tr></tr>
@@ -191,7 +191,7 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
   </tr>
 </table>
 
-## Statistics
+### Statistics
 
 <table style="width:100%;font-size:4px">
   <tr></tr>
@@ -254,9 +254,9 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
   </tr>
 </table>
 
-# Quantifier-free non-linear integer arithmetic (QF_NIA)
+## Quantifier-free non-linear integer arithmetic (QF_NIA)
 
-## Results
+### Results
 
 <table style="width:100%;font-size:4px">
   <tr></tr>
@@ -329,7 +329,7 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
   </tr>
 </table>
 
-## Statistics
+### Statistics
 
 <table style="width:100%;font-size:4px">
   <tr></tr>
