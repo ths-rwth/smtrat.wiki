@@ -193,6 +193,8 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
 
 ### Statistics
 
+The following statistics give a rough estimation of the structure of each benchmark set's instances.
+
 <table style="width:100%;font-size:4px">
   <tr></tr>
   <tr>
@@ -251,6 +253,41 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
     <td align="right">7</td>
     <td align="right">884</td>
     <td align="right">1</td>
+  </tr>
+</table>
+
+The following table investigates in how many instances (in percent) the corresponding SMT-RAT strategy involves the CADModule (implements the cylindrical algebraic decomposition). 
+
+<table style="width:100%;font-size:4px">
+  <tr></tr>
+  <tr>
+    <th>benchmark</th>
+    <th align="center">rat1</th>
+    <th align="center">rat2</th>
+  </tr>
+  <tr><td><b>Hong</b> (20)</td>
+    <td align="right">95.0%</td>
+    <td align="right">0.0%</td>
+  </tr>
+  <tr><td><b>Keymaera</b> (421)</td>
+    <td align="right">-</td>
+    <td align="right">-</td>
+  </tr>
+  <tr><td><b>Kissing</b> (45)</td>
+    <td align="right">2.2%</td>
+    <td align="right">8.9%</td>
+  </tr>
+  <tr><td><b>Meti-Tarski</b> (7713)</td>
+    <td align="right">25.6%</td>
+    <td align="right">21.7%</td>
+  </tr>
+  <tr><td><b>Witness</b> (99)</td>
+    <td align="right">14.1%</td>
+    <td align="right">64.6%</td>
+  </tr>
+  <tr><td><b>Zankl</b> (166)</td>
+    <td align="right">4.2%</td>
+    <td align="right">9.0%</td>
   </tr>
 </table>
 
@@ -331,6 +368,8 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
 
 ### Statistics
 
+The following statistics give a rough estimation of the structure of each benchmark set's instances.
+
 <table style="width:100%;font-size:4px">
   <tr></tr>
   <tr>
@@ -360,3 +399,21 @@ The following experimental results are obtained on a 2.1 GHz AMD and the solving
   </tr>
 </table>
 
+The following table investigates in how many instances (in percent) the corresponding SMT-RAT strategy involves the CADModule (implements the cylindrical algebraic decomposition). 
+
+<table style="width:100%;font-size:4px">
+  <tr></tr>
+  <tr>
+    <th>benchmark</th>
+    <th align="center">rat1</th>
+    <th align="center">rat2</th>
+  </tr>
+  <tr><td><b>AProve</b> (8829)</td>
+    <td align="right">1.3%</td>
+    <td align="right">8.6%</td>
+  </tr>
+  <tr><td><b>Calypto</b> (177)</td>
+    <td align="right">1.7%</td>
+    <td align="right">0.0%</td>
+  </tr>
+</table>
