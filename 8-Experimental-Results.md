@@ -217,7 +217,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <th align="center">maximal <p> number of <p> variables</th>
     <th align="center">maximal <p> Boolean <p> complexity</th>
   </tr>
-  <tr><td><b>[Hong](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Hong</a></b></td>
     <td align="right">10</td>
     <td align="right">10</td>
     <td align="right">1</td>
@@ -225,7 +225,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <td align="right">20</td>
     <td align="right">1</td>
   </tr>
-  <tr><td><b>[Keymaera](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Keymaera</a></b></td>
     <td align="right">2</td>
     <td align="right">9</td>
     <td align="right">5</td>
@@ -233,7 +233,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <td align="right">54</td>
     <td align="right">252</td>
   </tr>
-  <tr><td><b>[Kissing](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Kissing</a></b></td>
     <td align="right">2</td>
     <td align="right">36</td>
     <td align="right">1</td>
@@ -241,7 +241,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <td align="right">100</td>
     <td align="right">1</td>
   </tr>
-  <tr><td><b>[Meti-Tarski](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Meti-Tarski</a></b></td>
     <td align="right">6</td>
     <td align="right">3</td>
     <td align="right">1</td>
@@ -249,7 +249,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <td align="right">8</td>
     <td align="right">9</td>
   </tr>
-  <tr><td><b>[Witness](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Witness</a></b></td>
     <td align="right">3</td>
     <td align="right">3</td>
     <td align="right">1</td>
@@ -257,7 +257,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <td align="right">4</td>
     <td align="right">1</td>
   </tr>
-  <tr><td><b>[Zankl](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Zankl</a></b></td>
     <td align="right">3</td>
     <td align="right">82</td>
     <td align="right">1</td>
@@ -276,27 +276,27 @@ The following table investigates in how many instances (in percent) the correspo
     <th align="center">rat1</th>
     <th align="center">rat2</th>
   </tr>
-  <tr><td><b>[Hong](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b> (20)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Hong</a></b> (20)</td>
     <td align="right">95.0%</td>
     <td align="right">0.0%</td>
   </tr>
-  <tr><td><b>[Keymaera](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b> (421)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Keymaera</a></b> (421)</td>
     <td align="right">-</td>
     <td align="right">-</td>
   </tr>
-  <tr><td><b>[Kissing](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b> (45)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Kissing</a></b> (45)</td>
     <td align="right">2.2%</td>
     <td align="right">8.9%</td>
   </tr>
-  <tr><td><b>[Meti-Tarski](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b> (7713)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Meti-Tarski</a></b> (7713)</td>
     <td align="right">25.6%</td>
     <td align="right">21.7%</td>
   </tr>
-  <tr><td><b>[Witness](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b> (99)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Witness</a></b> (99)</td>
     <td align="right">14.1%</td>
     <td align="right">64.6%</td>
   </tr>
-  <tr><td><b>[Zankl](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra)</b> (166)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-real-arithmetic-qf_nra">Zankl</a></b> (166)</td>
     <td align="right">4.2%</td>
     <td align="right">9.0%</td>
   </tr>
@@ -331,7 +331,7 @@ Calypto [\[6\]](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#bib
     <th align="center">solved <p> instances</h><th align="center">solving <p> time</th>
     <th align="center">solved <p> instances</h><th align="center">solving <p> time</th>
   </tr>
-  <tr><td><b>[AProve](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia)</b> (8829)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia">AProve</a></b> (8829)</td>
     <td align="right">79.5%</td><td align="right">5077.8</td>
     <td align="right">80.3%</td><td align="right">6128.4</td>
     <td align="right">76.6%</td><td align="right">10645.0</td>
@@ -355,7 +355,7 @@ Calypto [\[6\]](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#bib
     <td align="right">274</td><td align="right">2538.9</td>
     <td align="right">286</td><td align="right">926.4</td>
   </tr>
-  <tr><td><b>[Calypto](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia)</b> (177)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia">Calypto</a></b> (177)</td>
     <td align="right">83.6%</td><td align="right">123.3</td>
     <td align="right">78.0%</td><td align="right">323.9</td>
     <td align="right">37.3%</td><td align="right">402.1</td>
@@ -396,7 +396,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <th align="center">maximal <p> number of <p> variables</th>
     <th align="center">maximal <p> Boolean <p> complexity</th>
   </tr>
-  <tr><td><b>[AProve](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia">AProve</a></b></td>
     <td align="right">2</td>
     <td align="right">14</td>
     <td align="right">1</td>
@@ -404,7 +404,7 @@ The following statistics give a rough estimation of the structure of each benchm
     <td align="right">985</td>
     <td align="right">1</td>
   </tr>
-  <tr><td><b>[Calypto](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia)</b></td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia">Calypto</a></b></td>
     <td align="right">2</td>
     <td align="right">26</td>
     <td align="right">36</td>
@@ -423,11 +423,11 @@ The following table investigates in how many instances (in percent) the correspo
     <th align="center">rat1</th>
     <th align="center">rat2</th>
   </tr>
-  <tr><td><b>[AProve](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia)</b> (8829)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia">AProve</a></b> (8829)</td>
     <td align="right">1.3%</td>
     <td align="right">8.6%</td>
   </tr>
-  <tr><td><b>[Calypto](https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia)</b> (177)</td>
+  <tr><td><b><a href="https://github.com/smtrat/smtrat/wiki/8-Experimental-Results#quantifier-free-non-linear-integer-arithmetic-qf_nia">Calypto</a></b> (177)</td>
     <td align="right">1.7%</td>
     <td align="right">0.0%</td>
   </tr>
