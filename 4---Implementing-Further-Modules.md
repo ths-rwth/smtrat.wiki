@@ -116,10 +116,11 @@ The ```module``` class provides a rich set of methods for the analysis of the im
 ```static void addAssumptionToCheck( const X&, bool, const string& )```
 
 Adds the given formulas to those, which are going to be stored as an SMT-LIB file, with the assumption that they are satisfiable, if the given Boolean argument is ```true```, or unsatisfiable, if the given Boolean argument is ```false```. The formulas can be passed as one of the following types (```X``` can be one of the following data structures)
-* ```Formula``` (a single formula of any type)
+* ```FormulaT``` (a single formula of any type)
 * ```ModuleInput``` (the entire received or passed formula of a module)
-* ```FormulasT``` (a set of formulas, which is considered to be a conjunction)
-* ```ConstraintsT``` (a set of constraints, which is considered to be a conjunction)
+* ```FormulasT``` (a vector of formulas)
+* ```FormulaSetT``` (a set of formulas)
+* ```ConstraintsT``` (a set of constraints)
 
 The third argument of this function is any string which helps to identify the assumption, e.g., involving the name of the module and for which purpose this assumption has been made.
 
