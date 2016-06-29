@@ -69,9 +69,9 @@ and the formulas itself (either with a set of arguments or directly):
 
 ```
  FormulasT subformulasA;
- subformulasA.insert( FormulaT( carl::FormulaType::NOT, atomC ) );
- subformulasA.insert( atomA );
- subformulasA.insert( atomB );
+ subformulasA.emplace_back( carl::FormulaType::NOT, atomC );
+ subformulasA.push_back( atomA );
+ subformulasA.push_back( atomB );
  FormulaT phiA( carl::FormulaType::AND, std::move(subformulasA) );
  FormulaT phiB( carl::FormulaType::NOT, atomA );
  FormulaT phiC( carl::FormulaType::OR, phiB, atomC );
