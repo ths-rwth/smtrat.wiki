@@ -27,7 +27,7 @@ for satisfiability. Here we give an overview of all interfaces:
 
 * ```const std::vector<FormulasT>& infeasibleSubsets() const``` Returns one or more reasons for the unsatisfiability of the considered conjunction of  formulas of this SMT-RAT composition. A reason is an infeasible subset of the sub-formulas of this conjunction.
 
-* ```const Model model() const``` Returns an assignment of the variables, which occur in the so far added formulas, to values of their domains, such that it satisfies the conjunction of these formulas. Note, that an assignment is only provided if the conjunction of so far added formulas is satisfiable. Furthermore, when solving non-linear real arithmetic formulas the assignment could contain other variables or freshly introduced variables.
+* ```const Model& model() const``` Returns an assignment of the variables, which occur in the so far added formulas, to values of their domains, such that it satisfies the conjunction of these formulas. Note, that an assignment is only provided if the conjunction of so far added formulas is satisfiable. Furthermore, when solving non-linear real arithmetic formulas the assignment could contain other variables or freshly introduced variables.
 
 * ```std::vector<FormulaT> lemmas() const``` Returns valid formulas, which we call lemmas. For instance the ```ICPModule``` might return lemmas being splitting decisions, which need to be processed in, e.g., a SAT solver. A _splitting decision_ has in general the form
 \[(c_1 \land \ldots \land c_n)\ \rightarrow (p \leq r\ \lor\ p > r)\]
