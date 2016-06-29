@@ -2,7 +2,7 @@ Any module is a derivation of the class ```Module``` and we give an introduction
 
 ## Main members of a module
 Here is an overview of the most important members of the class ```Module```.
-* ```vector<FormulasT> mInfeasibleSubsets``` Stores the infeasible subsets of the so far received formulas, if the module determined that their conjunction is not satisfiable.
+* ```vector<FormulaSetT> mInfeasibleSubsets``` Stores the infeasible subsets of the so far received formulas, if the module determined that their conjunction is not satisfiable.
 
 * ```Manager* const mpManager``` A pointer to the manager which maintains the allocation of modules (including this one) to other modules, when they call a backend for a certain formula. For further details see [here](https://github.com/smtrat/smtrat/wiki/5---Composing-A-Solver).
 
