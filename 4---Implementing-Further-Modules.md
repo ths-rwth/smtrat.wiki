@@ -6,7 +6,7 @@ Here is an overview of the most important members of the class ```Module```.
 
 * ```Manager* const mpManager``` A pointer to the manager which maintains the allocation of modules (including this one) to other modules, when they call a backend for a certain formula. For further details see [here](https://github.com/smtrat/smtrat/wiki/5---Composing-A-Solver).
 
-* ```const ModuleInput* mpReceivedFormula``` The received formula stores the conjunction of the so far received formulas, which this module considers for a satisfiability check. These formulas are of the type ```Formula``` and the ```ModuleInput``` is basically a list of such formulas, which never contains a formula more than once.
+* ```const ModuleInput* mpReceivedFormula``` The received formula stores the conjunction of the so far received formulas, which this module considers for a satisfiability check. These formulas are of the type ```FormulaT``` and the ```ModuleInput``` is basically a list of such formulas, which never contains a formula more than once.
 
 * ```ModuleInput* mpPassedFormula``` The passed formula stores the conjunction of the formulas which this module passes to a backend to be solved for satisfiability. There are dedicated methods to change this member, which are explained in the following.
 
@@ -17,7 +17,7 @@ In the following we explain which methods must be implemented in order to fill t
 
 ### Informing about a constraint
 ```
- bool MyModule::informCore( const Formula& _constraint )
+ bool MyModule::informCore( const FormulaT& _constraint )
  {
      // Write the implementation here.
  }
@@ -87,18 +87,18 @@ Adds the formula at the given positition in the received formula to the passed f
 ```
 std::pair<ModuleInput::iterator,bool> addSubformulaToPassedFormula
 (
-    const Formula&
+    const FormulaT&
 )		
 
 std::pair<ModuleInput::iterator,bool> addSubformulaToPassedFormula
 (
-    const Formula&,
-    const Formula&
+    const FormulaT&,
+    const FormulaT&
 )
 		
 std::pair<ModuleInput::iterator,bool> addSubformulaToPassedFormula
 (
-    const Formula&,
+    const FormulaT&,
     std::shared_ptr<std::vector<FormulaT>>&
 )
 ```
@@ -132,7 +132,7 @@ This method stores all collected assumptions to the file ```assumptions.smt2```,
 ```
  void checkInfSubsetForMinimality
  (
-     vector<FormulasT>::const_iterator,
+     vector<FormulaSetT>::const_iterator,
      const string&,
      unsigned
  ) const
