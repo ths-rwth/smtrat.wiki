@@ -1,1 +1,0 @@
-See http://smtrat.github.io/dc/da6/architecture.html
