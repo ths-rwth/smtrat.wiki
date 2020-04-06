@@ -1,1 +1,1 @@
-Please refer to the docs at http://smtrat.github.io/.
+Please read to the docs at http://smtrat.github.io/.
