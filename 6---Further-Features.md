@@ -1,1 +1,0 @@
-See https://smtrat.github.io/df/d32/md__home_travis_build_smtrat_smtrat_doc_markdown_08-other-tools.html
